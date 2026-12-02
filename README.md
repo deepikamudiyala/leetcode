@@ -385,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/deepikamudiyala/leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0739-daily-temperatures](https://github.com/deepikamudiyala/leetcode/tree/master/0739-daily-temperatures) |
 | [0856-score-of-parentheses](https://github.com/deepikamudiyala/leetcode/tree/master/0856-score-of-parentheses) |
+| [0901-online-stock-span](https://github.com/deepikamudiyala/leetcode/tree/master/0901-online-stock-span) |
 | [1021-remove-outermost-parentheses](https://github.com/deepikamudiyala/leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/deepikamudiyala/leetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/deepikamudiyala/leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -396,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/deepikamudiyala/leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/deepikamudiyala/leetcode/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/deepikamudiyala/leetcode/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/deepikamudiyala/leetcode/tree/master/0901-online-stock-span) |
 | [2487-remove-nodes-from-linked-list](https://github.com/deepikamudiyala/leetcode/tree/master/2487-remove-nodes-from-linked-list) |
 ## Queue
 |  |
@@ -669,10 +671,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/deepikamudiyala/leetcode/tree/master/0155-min-stack) |
 | [0295-find-median-from-data-stream](https://github.com/deepikamudiyala/leetcode/tree/master/0295-find-median-from-data-stream) |
 | [0380-insert-delete-getrandom-o1](https://github.com/deepikamudiyala/leetcode/tree/master/0380-insert-delete-getrandom-o1) |
+| [0901-online-stock-span](https://github.com/deepikamudiyala/leetcode/tree/master/0901-online-stock-span) |
 ## Data Stream
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/deepikamudiyala/leetcode/tree/master/0295-find-median-from-data-stream) |
+| [0901-online-stock-span](https://github.com/deepikamudiyala/leetcode/tree/master/0901-online-stock-span) |
 ## Union-Find
 |  |
 | ------- |
